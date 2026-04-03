@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DocFlow.Api/DocFlow.Api.csproj" />
+    <Project Path="src/DocFlow.Cli/DocFlow.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DocFlow.Api.Tests/DocFlow.Api.Tests.csproj" />
+  </Folder>
+</Solution>

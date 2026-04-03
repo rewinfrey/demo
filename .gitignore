@@ -1,0 +1,8 @@
+bin/
+obj/
+*.db
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+appsettings.*.local.json
